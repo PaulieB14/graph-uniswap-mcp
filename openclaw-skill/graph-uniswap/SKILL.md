@@ -1,6 +1,6 @@
 ---
 name: graph-uniswap
-description: "Simulate a Uniswap swap before making it — amount out, effective price, price impact — computed offline from The Graph with the protocol's own concentrated-liquidity math. Also pools, token prices, pair lookup and live swap flow across Uniswap V2/V3/V4 on Ethereum, Arbitrum, Base, Polygon, Optimism and BSC. Trigger keywords: uniswap, swap, quote, price impact, slippage, how much would I get, pool, liquidity, fee tier, LP, DEX, token price, V3, V4."
+description: "Simulate a Uniswap swap before making it — amount out, effective price, price impact — computed offline from The Graph with the protocol's own concentrated-liquidity math. Also Uniswap pools, Uniswap token prices, pair lookup and live swap flow across Uniswap V2/V3/V4 on Ethereum, Arbitrum, Base, Polygon, Optimism and BSC. Trigger keywords: uniswap, uniswap swap, uniswap quote, uniswap price impact, uniswap slippage, uniswap pool, uniswap liquidity, uniswap fee tier, uniswap LP, uniswap DEX, uniswap token price, uniswap V2, uniswap V3, uniswap V4, how much would I get on Uniswap."
 version: 0.3.3
 homepage: https://github.com/PaulieB14/graph-uniswap-mcp
 metadata:
@@ -16,7 +16,7 @@ trade actually cost me?"* without an RPC, a node, or a private key.
 ## Setup
 
 Needs a free Graph API key (<https://thegraph.com/studio>, 100k queries/month free) in
-`GRAPH_API_KEY`. The server runs over stdio via `npx -y graph-uniswap-mcp`.
+`GRAPH_API_KEY`. The server runs over stdio via `npx -y graph-uniswap-mcp@0.3.3` (pinned to this skill's version).
 
 ## Picking a tool
 
