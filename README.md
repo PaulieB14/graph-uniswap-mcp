@@ -128,7 +128,7 @@ listed in `live_signal_candidates` whether or not anything is applied.
 **1. Get a free Graph API key** at <https://thegraph.com/studio> (Billing → API Keys — first
 100k queries/month are free).
 
-**2. Add the server to your MCP client.** No install needed — `npx` fetches the published build.
+**2. Add the server to your MCP client.** No install needed — `npx` fetches the published build, pinned to the version in `package.json` (`graph-uniswap-mcp@0.3.3`) so a later npm release cannot change what runs.
 
 **Claude Desktop** — `~/Library/Application Support/Claude/claude_desktop_config.json`
 (Windows: `%APPDATA%\Claude\claude_desktop_config.json`):
@@ -138,7 +138,7 @@ listed in `live_signal_candidates` whether or not anything is applied.
   "mcpServers": {
     "uniswap": {
       "command": "npx",
-      "args": ["-y", "graph-uniswap-mcp"],
+      "args": ["-y", "graph-uniswap-mcp@0.3.3"],
       "env": { "GRAPH_API_KEY": "your_key_here" }
     }
   }
@@ -148,7 +148,7 @@ listed in `live_signal_candidates` whether or not anything is applied.
 **Claude Code:**
 
 ```bash
-claude mcp add uniswap -e GRAPH_API_KEY=your_key_here -- npx -y graph-uniswap-mcp
+claude mcp add uniswap -e GRAPH_API_KEY=your_key_here -- npx -y graph-uniswap-mcp@0.3.3
 ```
 
 ## Try it

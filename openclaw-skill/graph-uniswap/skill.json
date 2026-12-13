@@ -18,7 +18,7 @@
     ],
     "transport": "stdio",
     "command": "npx",
-    "args": ["-y", "graph-uniswap-mcp"],
+    "args": ["-y", "graph-uniswap-mcp@0.3.3"],
     "env": { "GRAPH_API_KEY": "required — free at https://thegraph.com/studio" }
   }
 }
